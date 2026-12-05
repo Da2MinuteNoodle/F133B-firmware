@@ -1,0 +1,519 @@
+[142]HELLO! BOOT0 is starting!
+[144]BOOT0 commit : 44f17d7ce8-dirty
+sbi2ekernel
+uart: irq for uart1 already enabled
+
+===============================================================================================================
+|                  /'\_/`\       (_ )  _                      ( )( )     /' _`\    /' _`\
+|                  |     |   __   |version : V3.9.0                                                           |
+|commitid:                                                                                                    |
+|sunxiver: 40000                                                                                              |
+|timever : Fri, 12 Sep 2025 19:48:59 +0800                                                                    |
+|compiler: gcc version 8.4.0 (T-HEAD RISCV Tools V1.10.2 B20201104)                                           |
+|optimal : -Os -g -gdwarf-2 -gstrict-dwarf                                                                    |
+|linker  : GNU ld (GNU Binutils) 2.32                                                                         |
+|newlibc : 3.0.0                                                                                              |
+|author  : liyong                                                                                             |
+===============================================================================================================
+
+[DBG]: [__mount_parts:0300]:                                classname=DMS
+[DBG]: [__mount_parts:0301]:                                devname=dms01
+[DBG]: [__mount_parts:0328]:                                find last lun.
+[DBG]: [__mount_parts:0358]:                                nPart = 1.
+[DBG]: [__mount_parts:0487]:                                dmsPart: "DMS\dms010" is linked to symbel "B".
+[ERR]: [esFSYS_pread:0331]:                                 fs fatal err
+[ERR]: [esFSYS_pread:0331]:                                 fs fatal err
+[ERR]: [esFSYS_pread:0331]:                                 fs fatal err
+[ERR]: [esFSYS_pread:0331]:                                 fs fatal err
+mount errno: -19!
+[DBG]: [esFSYS_mntfs:0333]:                                 melis_devfs,mount on B.
+[DBG]: [kservice_maintask:0845]:                            partition [B] plug in..
+[DBG]: [__mount_parts:0300]:                                classname=DISK
+[DBG]: [__mount_parts:0301]:                                devname=RAMDISK
+[DBG]: [__mount_parts:0328]:                                find last lun.
+[DBG]: [__mount_parts:0358]:                                nPart = 1.
+[DBG]: [__mount_parts:0487]:                                rawpart: "DISK\RAMDISK0" is linked to symbel "C".
+[ERR]: [esFSYS_mntfs:0314]:                                 identify the filesystem failure.
+[ERR]: [__mount_parts:0542]:                                mount C failure.
+usb_drivers_init()
+[T000010][L569][usb-aoa]:aoaInit()
+[T000010][L677][usb-adr]:adrInit()
+[T000010][L266][usb-ios]:iosInit()
+dfs already init.
+flash : 1
+sip : 0
+hal_spi_hw_config()2025 [spi0] clock_frequency = 50000000HZ
+hal_spi_init()2215 [spi0] DMA xfer enable
+nor_scan
+flash : 1
+sip : 0
+hal_spi_hw_config()2025 [spi0] clock_frequency = 50000000HZ
+hal_spi_init()2215 [spi0] DMA xfer enable
+nor_factory_init
+nor flash init ok
+scheduler startup
+[DBG]: [__mount_parts:0300]:                                classname=DISK
+[DBG]: [__mount_parts:0301]:                                devname=ROOTFS
+[DBG]: [__mount_parts:0328]:                                find last lun.
+[DBG]: [__mount_parts:0358]:                                nPart = 1.
+[DBG]: [__mount_parts:0487]:                                rawpart: "DISK\ROOTFS0" is linked to symbel "D".
+[DBG]: [esFSYS_mntfs:0333]:                                 minfs,mount on D.
+[DBG]: [kservice_maintask:0845]:                            partition [D] plug in..
+[DBG]: [melis_udisk_part_check:0557]:                       melis_udisk_part_check 557 copy udisk_buff
+
+[DBG]: [__mount_parts:0300]:                                classname=DISK
+[DBG]: [__mount_parts:0301]:                                devname=UDISK
+[DBG]: [__mount_parts:0328]:                                find last lun.
+[DBG]: [check_msdos_partition:0640]:
+[DBG]: [__mount_parts:0358]:                                nPart = 1.
+[DBG]: [__mount_parts:0487]:                                rawpart: "DISK\UDISK0" is linked to symbel "E".
+[DBG]: [esFSYS_mntfs:0333]:                                 fat,mount on E.
+[DBG]: [kservice_maintask:0845]:                            partition [E] plug in..
+SDC:hal_sdc_create host:0x40a07038 id:0
+host debug mask 3c[ERR] SDC:bus-width default: 4
+[ERR] SDC:name ???,port 6,port_num 1,mul_sel 2, pull 1, drv_level 3
+[ERR] SDC:name ???,port 6,port_num 2,mul_sel 2, pull 1, drv_level 3
+[ERR] SDC:name ???,port 6,port_num 3,mul_sel 2, pull 1, drv_level 3
+[ERR] SDC:name ???,port 0,port_num 0,mul_sel 0, pull 0, drv_level 0
+[ERR] SDC:name ???,port 0,port_num 0,mul_sel 0, pull 0, drv_level 0
+[ERR] SDC:name ???,port 0,port_num 0,mul_sel 0, pull 0, drv_level 0
+[ERR]: [gpio_conf_set:0468]:                                gpio_desc is not inited
+
+[ERR]: [hal_gpio_pinmux_set_function:0701]:                 set pin mux error!
+
+[ERR] SDC:[sdmmc sdc0] PIN18446744073709551584 set function failed! return -1
+[ERR] SDC:sdmmc0 use default pin setting
+SDC:Not implement __mci_restore_io,939
+SDC:Not imp hal_sdc_init,2708
+SDC:hal_sdc_init,2748 no imp
+SDC:hal_sdc_init,2757 no imp
+SDC:SDC Host Capability:0x20f Ocr avail:0x3f0000
+SDC:Not implement __mci_hold_io,924
+SDC:SDC cd_mode:2 present_val:0
+SDC:SDC id:0 dma_use:1 present:0
+ driver version SD/MMC/SDIO Host Controller Driver(v0.30 2023-10-30 12:10) init ok.
+host_id =0!
+[ERR]: [hal_ths_init:0094]:                                 0x2009404, 0x2009400, 0x2009430, 0x2009408
+
+key name:thermal_sensor key size:64 key offset:20
+
+thermal_sensor:
+11 41 d4 88 0e 30 ed 01
+[DBG]: [sunxi_driver_audio_init:1019]:                      *****driver audio init*****
+
+[ERR]: [gpio_conf_set:0468]:                                gpio_desc is not inited
+
+[ERR]: [hal_gpio_pinmux_set_function:0701]:                 set pin mux error!
+
+sunxi_cir_init()664 cir[0] hardware init error, ret:-4
+[ERR]: [tv_probe:1557]:                                     tv_probe()1557 - of_property_read_string tv_power failed!
+
+key name:tvout key size:32 key offset:44
+
+tvout:
+66 02 00 80 00 00 00 00 74 76 6f 75 74 00 00 00
+[ERR]: [tve_low_get_sid:0568]:                              get TV0 efuse fail!
+
+Warning: clk pll-audio0 should not be changed, please recheck whether the operation is correct
+[SND_ERR][sunxi_daudio_gpio_init:1012][daudio1] sys_config has no GPIO
+[T000047][L337][usb/init_melis]:create usb monitor thread ok...
+[T000048][L344][usb/init_melis]:hal_usb_monitor_init---vbus_gpio_state=1
+[DBG]: [vb2_queue_init:0646]:                               q->is_output 0, q->copy_timestamp 0.
+aic_dev_init
+(Engineering Build) (Jun 24 2025 10:38:34)
+wifi sdc_id=1
+fetch wifi_pwr_en from script failed
+platform_pwr_en_pin_set() g_wifi_pwr_hdl=0, en=0
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\mod\slib.mod.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\mod\display.mod.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\mod\mixture.mod.
+platform_pwr_en_pin_set() g_wifi_pwr_hdl=0, en=1
+MSG:L1368(emodules/mod_mixture/mod_mixture.c):ret=0, logotype_set_value=1
+MSG:L1377(emodules/mod_mixture/mod_mixture.c):ret=0, logo_set_value=0
+MSG:L1384(emodules/mod_mixture/mod_mixture.c):ret=0, contrast_set_value=50
+MSG:L1391(emodules/mod_mixture/mod_mixture.c):ret=0, bright_set_value=50
+MSG:L1398(emodules/mod_mixture/mod_mixture.c):ret=0, saturation_set_value=50
+MSG:L1405(emodules/mod_mixture/mod_mixture.c):ret=0, vcom_set_value=20
+MSG:L1412(emodules/mod_mixture/mod_mixture.c):ret=0, backlight_set_value=100
+MSG:L1419(emodules/mod_mixture/mod_mixture.c):ret=0, backlight_open_time=5
+MSG:L1618(emodules/mod_mixture/mod_mixture.c):get cfg fail, user_para, lr_level
+unc address 0x407aa6b8_mixture/mod_mixture.c):get cfg fail, user_para, ud_level
+func address 0x407aa708nit:1589]:                           fetch para from script failed
+[os E] OS_SemaphoreCreateBinary():68, OS_SemaphoreCreateBinary() NOT SUPPORT!
+SD::L1329(emodules/mod_mixture/mod_mixture.c):f_lcd_vcom = 30==========================================
+============= card information ==============fileLen=19089
+SD:Card Type     : SDIO61]:                                 filepath = d:\mod\vcoder.mod.
+SD:Card Spec Ver : 1.0
+SD:Card RCA      : 0x390b dc_create
+SD:Card OCR      : 0xa0ffff00072f8 id:1
+SD:    vol_window  : 0x00ffff00it
+SD:    to_1v8_acpt : 0sdc1 support uhs mpde
+SD:    high_capac  : 0efault: 4
+SD:Card CSD      :,port 7,port_num 0,mul_sel 2, pull 1, drv_level 1
+SD:    speed       : 50000 KHz_num 1,mul_sel 2, pull 1, drv_level 1
+SD:    cmd class   : 0x07,port_num 2,mul_sel 2, pull 1, drv_level 1
+SD:    capacity    : 0MB7,port_num 3,mul_sel 2, pull 1, drv_level 1
+SD:Card CUR_STA  :,port 7,port_num 4,mul_sel 2, pull 1, drv_level 1
+SD:    speed_mode  : DS: 25 MHznum 5,mul_sel 2, pull 1, drv_level 1
+SD:    bus_width   : 4in setting on sys_config.fex fail
+SD:    speed_class : 0 the voltage of PG
+SD:=============================================
+SD:***** sdio init ok *****16
+Initial card successity:0xf820f Ocr avail:0x3f0000
+tcpip_init:615 initfunc=0x0, arg=0x0
+netif_add:318 ipaddr[127.0.0.1]1
+[ERR] SDC:__mci_irq_handler,1025 raw_int:46 err!er(v0.30 2023-10-30 12:10) init ok.
+[ERR] SDC:SDC err, cmd 52,  RE RCEect
+[ERR] SDC:sdc 818 abnormal status: RespErr
+0m:max_data_len=512card:0x40b67038 id:1
+40500000=73c38820/mod_mixture/mod_mixture.c):jpg picture width = 800, height = 480  MSG:L1444(emodules/mod_mixture/mod_
+ flag:20=88200002y_set_vcom()active_cycle = 30
+chip_id=c3, chip_sub_id=2xture/mod_mixture.c):DISP_ENHANCE_SET_MODE  okMSG:L1524(emodules/mod_mixture/mod_mixture.c):DI
+SP_ENHANCE_SET_MODE  okMSG:L1560(emodules/mod_mixture/mod_mixture.c):DISP_ENHANCE_SET_MODE  okMSG:L1444(emodules/mod_mi
+### Upload firmware, @ = 120000t_vcom()active_cycle = 30
+SDC:Not implement __mci_restore_io,939
+### dst=0x4026b070, size=340184, n:1, m:14
+[open_lcd_backlight:0673]: rc:0, n:1, m:14                  mixture backlight = 50
+[DBG]: [mixture_get_link_mode:1738]: int:100 err!           mixture_get_link_mode() 0x0
+[ERR] SDC:SDC err, cmd 52,  RTO
+[DBG]: [awos_init_thread:0258]: s: RespErr                  awos_init_thread(): aoa
+[ERR] SDC:__mci_irq_handler,1025 raw_int:100 err!
+[DBG]: [awos_init_thread:0268]:                             awos_init_thread(): cpl
+[ERR] SDC:sdc 818 abnormal status: RespErr
+[DBG]: [LDR_LoadFile:0261]: 1025 raw_int:100 err!           filepath = d:\mod\charset.mod.
+[T000106][L234][usb/init_melis]:f_sw_usb_work_mode==1
+[T000106][L243][usb/init_melis]:to USB_WORK_MODE_HOST
+[ERR]: [usb_core_init:0036]:                                host enabled,no need init!
+SD:***** Try sdio *****
+[ERR]: [sunxi_hci_get_config_param:0439]: 600000000         get usb_drv_vbus_gpio fail!
+HAL_GetDevClock,90 Warning Use fix value 600000000
+SDC:SDC1 clock=25000000 kHz,src:1, n:0, m:11
+[ehci-usb1] insmod host driver!
+phy_vbase : 0x4200800, usbc_no : 1, efuse : 0x1ed300e
+phy_range config in vref mode success!ue 600000000
+add dev succeeded...000 kHz,src:1, n:0, m:5
+[ERR]: [sunxi_hci_get_config_param:0439]:                   get usb_drv_vbus_gpio fail!
+
+
+[ohci-usb1] insmod host driver!
+phy_vbase : 0x4200800, usbc_no : 1, efuse : 0x1ed300e
+cann't config trancevie rise range in VERF mode! origin:0x3, new:0x4
+phy_range config in vref mode fail!
+add dev succeeded...
+
+[ehci-usb0] insmod host driver!
+phy_vbase : 0x4101800, usbc_no : 0, efuse : 0x1ed300e
+phy_range config in vref mode success!
+add dev succeeded...
+
+[ohci-usb0] insmod host driver!
+phy_vbase : 0x4101800, usbc_no : 0, efuse : 0x1ed300e
+cann't config trancevie rise range in VERF mode! origin:0x3, new:0x4
+phy_range config in vref mode fail!
+Read FW mem: 00120000
+cfm: [00120000] = 001a0000
+Start app: 00120000
+msh />enter app_entry
+Execute startup script begin..............
+         install mod para num [2]: insmod d:\apps\desktop.mod
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\apps\desktop.mod.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\apps\applets.axf.
+add dev succeeded...
+[T000124][L189][usb/init_melis]:vbus_gpio_set()
+[T000124][L279][usb/init_melis]:sunxi_usb_hci_init -is ok
+[T000124][L180][usb/init_melis]:vbus_gpio_clr()
+rwnx_send_txpwr_ofst2x_req:Do not use txpwr_ofst2x
+get_userconfig_xtal_cap:enable       :0
+get_userconfig_xtal_cap:xtal_cap     :24
+get_userconfig_xtal_cap:xtal_cap_fine:31
+[T000130][L180][usb/init_melis]:vbus_gpio_clr()
+[T000132][msg][L14][mod_applets]applets_MInit()
+[T000132][msg][L25][mod_applets]applets_MOpen()
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\mod\user.mod.
+[DBG]: [dsk_reg_init_mdns_uds_conf:0498]:                   dsk_reg_init_mdns_uds_conf()
+
+[DBG]: [dsk_reg_init_IFINET6_conf:0438]:                    dsk_reg_init_IFINET6_conf()
+
+[DBG]: [dsk_reg_init_resolv_conf:0555]:                     dsk_reg_init_resolv_conf()
+
+[DBG]: [esDEV_Plugin:0382]:                                 plgmsg = \drv\touchpanel_cap.drv.
+[DBG]: [esDEV_Insmod:0072]:                                 modfile = \drv\touchpanel_cap.drv.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = \drv\touchpanel_cap.drv.
+[ERR]: [LDR_LoadFile:0271]:                                 open file [\drv\touchpanel_cap.drv] failed
+[ERR]: [esMODS_MInstall:0511]:                              load module file [\drv\touchpanel_cap.drv] failed
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\drv\touchpanel_cap.drv.
+[T000137][L180][usb/init_melis]:vbus_gpio_clr()
+card_detect removed sdmmc_test->card_id=0
+[WRN] SD:mmc_card_open card not exit! id:0
+card open fail
+[DBG]: [esDEV_Insmod:0183]:                                 pre- plugin module
+[T000143][L180][usb/init_melis]:vbus_gpio_clr()
+[T000148][L180][usb/init_melis]:vbus_gpio_clr()
+------ chsc5xxx i2c read fail ------
+
+[CHSC] function = semi_touch_read_bytes         , line = 242 : err code = -1
+------ chsc5xxx i2c read fail ------
+
+[CHSC] function = semi_touch_read_bytes         , line = 242 : err code = -1
+------ chsc5xxx i2c read fail ------
+
+[CHSC] function = semi_touch_read_bytes         , line = 242 : err code = -1
+[CHSC] function = semi_touch_init               , line = 183 : err code = -1
+[DBG]: [tw31xx_iic_read:0028]:                              iic_read_bytes fail...
+
+[DBG]: [ft5466_iic_read:0028]:                              iic_read_bytes fail...
+
+------ ret = -1 , chip_id[0] = 0x00 ------
+[T000153][L180][usb/init_melis]:vbus_gpio_clr()
+[DBG]: [ft5466_iic_read:0028]:                              iic_read_bytes fail...
+
+------ ret = -1 , chip_id[1] = 0x00 ------
+[T000159][L180][usb/init_melis]:vbus_gpio_clr()
+[DBG]: [st7102_iic_read:0027]:                              iic_read_bytes fail...
+
+------ ret = -1 , chip_id[0] = 0x00 ------
+[DBG]: [jd9365tn_iic_read:0025]:                            iic_read_bytes fail...
+
+[DBG]: [axs15260_iic_write:0014]:                           iic_write_bytes fail...
+
+------ check tp ic is gt911 , ic_type = 0 ------
+[DBG]: [esDEV_Insmod:0185]:                                 post plugin module
+[DBG]: [esDEV_Plugin:0382]:                                 plgmsg = \drv\uart_com.drv.
+[DBG]: [esDEV_Insmod:0072]:                                 modfile = \drv\uart_com.drv.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = \drv\uart_com.drv.
+[ERR]: [LDR_LoadFile:0271]:                                 open file [\drv\uart_com.drv] failed
+[ERR]: [esMODS_MInstall:0511]:                              load module file [\drv\uart_com.drv] failed
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\drv\uart_com.drv.
+[T000164][L180][usb/init_melis]:vbus_gpio_clr()
+[DBG]: [esDEV_Insmod:0183]:                                 pre- plugin module
+UART COM VER=V14.48
+Warning: clk apb1 should not be changed, please recheck whether the operation is correct
+[DBG]: [esDEV_Insmod:0185]:                                 post plugin module
+[DBG]: [esDEV_Plugin:0382]:                                 plgmsg = \drv\key_ic.drv.
+[DBG]: [esDEV_Insmod:0072]:                                 modfile = \drv\key_ic.drv.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = \drv\key_ic.drv.
+[ERR]: [LDR_LoadFile:0271]:                                 open file [\drv\key_ic.drv] failed
+[ERR]: [esMODS_MInstall:0511]:                              load module file [\drv\key_ic.drv] failed
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\drv\key_ic.drv.
+[DBG]: [hal_uart_com_control:0062]:                         hal_uart_com_control():UART_COM_REG_PROC_HANDLER uart_com_d
+rv.used=0
+
+[DBG]: [hal_uart_com_control:0066]:                         hal_uart_com_control @66
+
+[T000172][L180][usb/init_melis]:vbus_gpio_clr()
+[DBG]: [esDEV_Insmod:0183]:                                 pre- plugin module
+[DBG]: [esDEV_Insmod:0185]:                                 post plugin module
+[DBG]: [esDEV_Plugin:0382]:                                 plgmsg = \drv\auxdevice.drv.
+[DBG]: [esDEV_Insmod:0072]:                                 modfile = \drv\auxdevice.drv.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = \drv\auxdevice.drv.
+[ERR]: [LDR_LoadFile:0271]:                                 open file [\drv\auxdevice.drv] failed
+[ERR]: [esMODS_MInstall:0511]:                              load module file [\drv\auxdevice.drv] failed
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\drv\auxdevice.drv.
+[DBG]: [esDEV_Insmod:0183]:                                 pre- plugin module
+[DBG]: [esDEV_Insmod:0185]:                                 post plugin module
+[DBG]: [esDEV_Plugin:0382]:                                 plgmsg = \drv\audio_input.drv.
+[DBG]: [esDEV_Insmod:0072]:                                 modfile = \drv\audio_input.drv.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = \drv\audio_input.drv.
+[ERR]: [LDR_LoadFile:0271]:                                 open file [\drv\audio_input.drv] failed
+[ERR]: [esMODS_MInstall:0511]:                              load module file [\drv\audio_input.drv] failed
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\drv\audio_input.drv.
+[DBG]: [esDEV_Insmod:0183]:                                 pre- plugin module
+[DBG]: [esDEV_Insmod:0185]:                                 post plugin module
+[DBG]: [esDEV_Plugin:0382]:                                 plgmsg = \drv\fm_tx.drv.
+[DBG]: [esDEV_Insmod:0072]:                                 modfile = \drv\fm_tx.drv.
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = \drv\fm_tx.drv.
+[ERR]: [LDR_LoadFile:0271]:                                 open file [\drv\fm_tx.drv] failed
+[DBG]: [uart_com_task:1281]:                                call state=5
+
+[ERR]: [esMODS_MInstall:0511]:                              load module file [\drv\fm_tx.drv] failed
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\drv\fm_tx.drv.
+[DBG]: [esDEV_Insmod:0183]:                                 pre- plugin module
+[T000188][L180][usb/init_melis]:vbus_gpio_clr()
+FM TX DRV VER=V00.00
+[DBG]: [esDEV_Insmod:0185]:                                 post plugin module
+[ERR]: [power_det_io_init:0262]:                            get power_det_io fail
+[T000193][L180][usb/init_melis]:vbus_gpio_clr()
+MSG:L5308(livedesk/leopard/applets/apps/app_root/app_root.c):app_root_init()
+[DBG]: [alsa_mixer_set_volume:0630]:                        Now card: audiocodec set Capturegain to:157, err:0
+[T000198][L180][usb/init_melis]:vbus_gpio_clr()
+[T000203][L180][usb/init_melis]:vbus_gpio_clr()
+[T000208][L180][usb/init_melis]:vbus_gpio_clr()
+[T000213][L180][usb/init_melis]:vbus_gpio_clr()
+key name:chipid key size:128 key offset:0
+
+chipid:
+XX XX XX XX XX XX XX XX XX XX XX XX XX XX XX XX
+[T000215][L407][wifi]:fhost_mac_addr XX XX XX XX XX XX
+wifi event: 1, event_type: 1
+wifi_init_Func init_wifi ret=0, wifi_init_state=-496311702
+wifi_init_Func is ok
+MSG:L1963(livedesk/leopard/applets/apps/app_root/app_root.c):ret=-4, power_on_into_app_set_value=2
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\mod\video_play.mod.
+MSG:L5391(livedesk/leopard/applets/apps/app_root/app_root.c):last_app_id == 200
+MSG:L5392(livedesk/leopard/applets/apps/app_root/app_root.c):last_root_type == 0
+MSG:L5396(livedesk/leopard/applets/apps/app_root/app_root.c):first_app_id==200
+MSG:L5397(livedesk/leopard/applets/apps/app_root/app_root.c):first_root_type==0
+MSG:L5410(livedesk/leopard/applets/apps/app_root/app_root.c):root_type == 0
+MSG:L5411(livedesk/leopard/applets/apps/app_root/app_root.c):sd_root == 0
+MSG:L5412(livedesk/leopard/applets/apps/app_root/app_root.c):usb_root == 0
+MSG:L5413(livedesk/leopard/applets/apps/app_root/app_root.c):usb2_root == 0
+[T000222][L180][usb/init_melis]:vbus_gpio_clr()
+[DBG]: [uart_com_task:1574]:                                cust_code=88
+
+[DBG]: [uart_com_task:1799]:                                uart_sys_state.rfcomm_state=0
+
+------ get mcu ok , is mcu 69157 ------
+MSG:L2906(livedesk/leopard/applets/apps/app_root/app_root.c):------ open aux successed , aux_type = 1 , bt_type = 7 ---
+---
+[DBG]: [hal_uart_com_control:0426]:                         hal_uart_com_control():UART_COM_REG_USER_EXT_CB uart_com_dr
+v.used=1
+
+[DBG]: [hal_uart_com_control:0430]:                         hal_uart_com_control @430
+
+MSG:L1907(livedesk/leopard/applets/apps/app_root/app_root.c):app_root_set_cpl_ios()
+MSG:L1916(livedesk/leopard/applets/apps/app_root/app_root.c):f_cpl_ios==1
+MSG:L1919(livedesk/leopard/applets/apps/app_root/app_root.c):carplay
+MSG:L2680(livedesk/leopard/applets/apps/app_root/app_root.c):ret=0, str_usb_fw_val=f:\\F133_IMG\\melis_f133-b-pnd-16M-b
+oard_uart0_16Mnor.img
+MSG:L2689(livedesk/leopard/applets/apps/app_root/app_root.c):ret=0, str_sd_fw_val=g:\\F133_IMG\\melis_f133-b-pnd-16M-bo
+ard_uart0_16Mnor.img
+MSG:L5445(livedesk/leopard/applets/apps/app_root/app_root.c):reg_root_para->last_app_id == 200
+MSG:L4384(livedesk/leopard/applets/apps/app_root/app_root.c):__power_on_determine_first_app_id()root_ctrl->first_device
+ = 0
+@L4467(livedesk/leopard/applets/apps/app_root/app_root.c)
+[ERR]: [esMODS_MIoctrl:0882]:                               invalid parameter!
+[ERR]: [esMODS_MIoctrl:0882]:                               invalid parameter!
+[ERR]: [esMODS_MIoctrl:0882]:                               invalid parameter!
+[ERR]: [esMODS_MIoctrl:0882]:                               invalid parameter!
+MSG:L4469(livedesk/leopard/applets/apps/app_root/app_root.c):bt_new_status=0
+[DBG]: [__root_get_videoi[T000238][L180][usb/init_melis]:vbus_gpio_clr()
+n_and_speaking_state:6253]:                                 ---return 0---
+
+MSG:L4555(livedesk/leopard/applets/apps/app_root/app_root.c):last_app_id == 404
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\mod\leopard.mod.
+@L5227(livedesk/leopard/applets/apps/app_root/app_root.c)
+(Engineering Build) (Feb  7 2025 18:45:18)
+[T000240][L829][aic_dev]:wifi_ver:D40L-250624
+[T000242][L839][aic_dev]:aic_dev_control----WIFI_CMD_START
+custom_vendor_ie 122
+[T000242][L889][aic_dev]:wifi_mode=1
+aic_cli_cmd_init
+cli_wifi_task
+netif_add:318 ipaddr[0.0.0.0]
+lwip_netconn_do_connected:1385 op_completed_sem -----
+[T000243][L180][usb/init_melis]:vbus_gpio_clr()
+fhost_set_max_sta_num 1
+lwip_netconn_do_connected:1385 op_completed_sem -----
+lwip_netconn_do_connected:1385 op_completed_sem -----
+Wps_context 536
+[T000248][L180][usb/init_melis]:vbus_gpio_clr()
+[T000255][L180][usb/init_melis]:vbus_gpio_clr()
+[T000265][L180][usb/init_melis]:vbus_gpio_clr()
+[20250101.000003.478]i[ui_entry][leopard_winproc:310:-1]MOD_LEOPARD_CMD_SET_CB
+
+[20250101.000003.478]i[ui_entry][leopard_winproc:320:-1]MOD_LEOPARD_CMD_START
+
+[T000270][MSG][L272][lv_font_sft]to load font20.sft
+[T000270][L180][usb/init_melis]:vbus_gpio_clr()
+[T000272][MSG][L299][lv_font_sft]baseline == 22
+g_screen_width=800, g_screen_height=480
+Turn on 2d hardware acceleration fill.
+Turn on 2d hardware acceleration blit.
+Turn on 2d hardware acceleration blend.
+Turn on 2d hardware acceleration scale.
+------ sid = 0 ------
+------ mapping_en = 0 ------
+------ x_revert = 0 ------
+------ y_revert = 0 ------
+------ screen_max_x = 800 , screen_max_y = 480 ------
+------ tp_max_x = 800 , tp_max_y = 480 ------
+Mod:d:\apps\desktop.mod Installed!, mod id=127
+...............Execute startup script end
+[T000275][L180][usb/init_melis]:vbus_gpio_clr()
+[T000280][L180][usb/init_melis]:vbus_gpio_clr()
+vendor_ie 122
+[DBG]: [__root_net_init:5268]:                              wifi_init_ret=0
+
+[T000285][L180][usb/init_melis]:vbus_gpio_clr()
+[20250101.000003.633]e[ResPack][Respack_init:40:2570]fopen�D:/appres/res.bin fail
+[T000290][L180][usb/init_melis]:vbus_gpio_clr()
+[T000295][L180][usb/init_melis]:vbus_gpio_clr()
+ttfbin[368814] CRC32=c517a310
+Unicode[49][1][96] CRC16=a343
+Unicode[50][2][166] CRC16=5246
+Unicode[51][3][166] CRC16=1681
+Unicode[52][4][166] CRC16=be6c
+Unicode[53][5][166] CRC16=8fe4
+Unicode[54][6][166] CRC16=99e8
+Unicode[55][7][166] CRC16=dce2
+Unicode[56][8][166] CRC16=8f2c
+Unicode[57][9][166] CRC16=b391
+Unicode[48][0][166] CRC16=f9ac
+[T000300][L88][usb/init_melis]:set_sw_usb_gpio()
+[T000300][L165][usb/init_melis]:vbus_gpio_sw()
+MSG:L2296(livedesk/leopard/applets/apps/app_root/app_root.c):__proc_on_get_first_app_id()
+MSG:L2298(livedesk/leopard/applets/apps/app_root/app_root.c):last_app_id == 404
+MSG:L1241(livedesk/leopard/applets/apps/app_desktop/app_desktop.c):__proc_on_create()
+MSG:L2004(livedesk/leopard/applets/apps/app_root/app_root.c):__proc_on_get_bt_name()
+MSG:L2007(livedesk/leopard/applets/apps/app_root/app_root.c):str==BT_CAR_XXXXXX
+0:ui_cpl_tips   1:ui_desktop
+disp_drv hor_res=800, ver_res=480
+palloc g_screen_width*g_screen_height*4+1023)>>10 = 1500
+[DBG]: [close_logo:0223]:                                   mixture_para : startup_logo_en = 1
+[DBG]: [close_logo:0241]:                                   .......backlayer_set_fb logo_closed=0
+[DBG]: [close_logo:0244]:                                   close logo nowfhost_txq_vif_start, 20
+ 12WPA network 0: connected
+wifi event: 1, event_type: 1
+netif_add:318 ipaddr[0.0.0.0]
+network interface: en
+netif->num: 2
+MAC: XX XX XX XX XX XX
+FLAGS: UP LINK_UP ETHARP BROADCAST IGMP
+ip address: 0.0.0.0
+gw address: 0.0.0.0
+net mask  : 0.0.0.0
+network interface: ap (Default)
+netif->num: 1
+MAC: XX XX XX XX XX XX
+FLAGS: UP LINK_UP ETHARP BROADCAST IGMP
+ip address: 192.168.1.1
+gw address: 192.168.1.1
+net mask  : 255.255.255.0
+network interface: lo
+netif->num: 0
+MAC:
+FLAGS: UP LINK_UP
+ip address: 127.0.0.1
+gw address: 127.0.0.1
+net mask  : 255.0.0.0
+dns server #0: 239.190.173.222
+dns server #1: 32.86.55.64
+dns server #2: 32.86.55.64
+dns server #3: 0.0.0.0
+
+[DBG]: [close_logo:0266]:                                   esMODS_MIoctrl MOD_MIXTURE_STOP END
+[DBG]: [close_logo:0270]:                                   esMODS_MClose mod_mixture END
+[DBG]: [close_logo:0275]:                                   esMODS_MUninstall mod_mixture END
+[DBG]: [close_logo:0280]:                                   ui_mod_ctrl APP_CTRL_ROOT_INFORM_CLOSE_LOGO END
+[DBG]: [close_logo:0282]:                                   close logo end
+[DBG]: [__root_net_init:5284]:                              wifi_ver=D40L-250624
+
+[DBG]: [LDR_LoadFile:0261]:                                 filepath = d:\mod\mdns.mod.
+[T000471][MSG][L18][mod-mdns]MInit()
+[T000471][MSG][L19][mod-mdns]MDNS-V1.0
+[T000471][MSG][L20][mod-mdns]Sep 12 2025,19:49:19
+[T000471][MSG][L35][mod-mdns]MOpen()
+[T000471][MSG][L43][mdns]MDSN_Start dnsd_threadid = 0
+[T000471][MSG][L28][mdns]PosixDaemonFunc loop()
+[T000471][MSG][L31][mdns]PosixDaemon_main
+getgw gw=43200
+getgw6 gw=0
+getgw gw=43200
+getgw6 gw=0
+getnetmask netmask=65535
+getgw6 gw=0
+SocketGetInterfaceNetmask6() ifr6->ifr_name =en,ifr->ifr_index=3
+
+SetupOneInterface: ap 0x1.02f266p-1044 Registered
+
+SetupOneInterface: en 0x1.02f2cep-1044 Registered
